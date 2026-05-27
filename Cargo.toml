@@ -1,0 +1,24 @@
+[package]
+name = "ocli"
+version = "2.1.0"
+edition = "2021"
+description = "ocli — OpenCode Remote CLI: 通过 CDP 协议远程控制 OpenCode Desktop 的命令行工具"
+
+[[bin]]
+name = "oc"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+reqwest = { version = "0.12", default-features = false, features = ["json", "blocking", "rustls-tls"] }
+tokio-tungstenite = "0.24"
+futures-util = "0.3"
+anyhow = "1"
+dirs = "5"
+atty = "0.2"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+chrono = "0.4"
