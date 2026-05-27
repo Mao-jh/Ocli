@@ -9,7 +9,7 @@
 [![Build Status][ci-badge]][ci-url]
 
 [crates-badge]: https://img.shields.io/badge/rust-1.75%2B-orange?logo=rust
-[crates-url]: https://github.com/31423/ocli
+[crates-url]: https://github.com/Mao-jh/Ocli
 [license-badge]: https://img.shields.io/badge/license-MIT-blue
 [license-url]: #license
 [ci-badge]: https://img.shields.io/badge/build-passing-brightgreen
@@ -35,7 +35,7 @@
 ### 安装
 
 ```bash
-git clone https://github.com/31423/ocli.git
+git clone https://github.com/Mao-jh/Ocli.git
 cd ocli
 cargo build --release
 ```
